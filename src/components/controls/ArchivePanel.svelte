@@ -95,13 +95,14 @@ function getCategoryColor(post: Post): string {
 		return 'bg-[#dfd7d4]';
 	}
 
-	// 村上春樹，谷崎潤一郎，坂口安吾，白井智之，背筋 → #2e8b57
+	// 村上春樹，谷崎潤一郎，坂口安吾，白井智之，背筋，餅屋䖸 → #2e8b57
 	if (
 		title.includes('村上春樹') ||
 		title.includes('谷崎潤一郎') ||
 		title.includes('坂口安吾') ||
 		title.includes('白井智之') ||
-		title.includes('背筋')
+		title.includes('背筋') ||
+		title.includes('餅屋䖸')
 	) {
 		return 'bg-[#2e8b57]';
 	}

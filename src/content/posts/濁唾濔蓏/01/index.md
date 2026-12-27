@@ -1,10 +1,11 @@
 ---
-title: "濁唾濔蓏 01: 電脳呪詛"
+title: "餅屋䖸: 濁唾濔蓏"
 published: 2026-12-27 08:00:00
-tags: [ま行]
+tags:
+  - ま行
 category: Literature
-image: "./cover.png"
-description: "电脑诅咒"
+image: ./cover.png
+description: "01: 电脑诅咒"
 ---
 
 :::note[META]
