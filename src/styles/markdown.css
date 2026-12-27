@@ -26,6 +26,11 @@ p {
     text-indent: 0 !important;
   }
 
+  .no-indent,
+  .no-indent p {
+    text-indent: 0 !important;
+  }
+
   h1 {
     @apply text-3xl;
   }
